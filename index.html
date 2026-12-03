@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MARVEL ARCHIVE // Fase Seis &amp; Multiverso</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <div class="nav-container">
+      <a href="#" class="brand">
+        <span class="brand-badge">MARVEL</span>
+        <span class="brand-sub">Multiverse Hub</span>
+      </a>
+      <nav>
+        <a href="#fase-seis">Fase Seis</a>
+        <a href="#facciones">Facciones</a>
+        <a href="#doomsday">Doomsday</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <div class="eyebrow">● Actualizado // Diciembre 2026</div>
+        <h1 class="display-font">EL MULTIVERSO ALCANZA SU PUNTO CRÍTICO</h1>
+        <p>
+          Explora las producciones clave de la <strong>Fase Seis</strong> del UCM, desde el impacto de
+          <em>The Fantastic Four: First Steps</em> y <em>Spider-Man: Brand New Day</em> hasta la llegada de
+          <em>Avengers: Doomsday</em> y el horizonte de <em>Secret Wars</em>.
+        </p>
+        <div class="btn-group">
+          <a href="#fase-seis" class="btn btn-primary">Explorar Fase Seis</a>
+          <a href="#facciones" class="btn btn-ghost">Ver Facciones</a>
+        </div>
+      </div>
+
+      <aside class="spotlight-card" id="doomsday">
+        <div class="spotlight-tag">Estreno Inminente en Cines</div>
+        <h2 class="spotlight-title display-font">AVENGERS: DOOMSDAY</h2>
+        <p class="spotlight-desc">
+          Los hermanos Russo regresan para reunir a héroes de distintos universos frente a la amenaza del Doctor Doom.
+        </p>
+        <div class="countdown-grid" aria-label="Cuenta regresiva para Avengers: Doomsday">
+          <div class="time-box">
+            <div class="time-val" id="days">--</div>
+            <div class="time-lbl">Días</div>
+          </div>
+          <div class="time-box">
+            <div class="time-val" id="hours">--</div>
+            <div class="time-lbl">Horas</div>
+          </div>
+          <div class="time-box">
+            <div class="time-val" id="minutes">--</div>
+            <div class="time-lbl">Min</div>
+          </div>
+          <div class="time-box">
+            <div class="time-val" id="seconds">--</div>
+            <div class="time-lbl">Seg</div>
+          </div>
+        </div>
+        <div class="release-meta">
+          <span>Estreno: 18 Dic 2026 (EE. UU.)</span>
+          <span>Fase Seis</span>
+        </div>
+      </aside>
+    </section>
+
+    <section id="fase-seis">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title display-font">CARTELERA FASE SEIS (2025–2027)</h2>
+          <p class="section-subtitle">
+            Filtra entre películas y series del universo cinematográfico y televisivo.
+          </p>
+        </div>
+      </div>
+
+      <div class="filters" role="group" aria-label="Filtrar producciones">
+        <button class="filter-btn active" data-filter="all">Todo</button>
+        <button class="filter-btn" data-filter="movie">Películas</button>
+        <button class="filter-btn" data-filter="series">Series</button>
+      </div>
+
+      <div class="cards-grid" id="productions-grid">
+        <article class="card" data-type="movie">
+          <div>
+            <div class="card-top">
+              <span class="pill pill-movie">Película</span>
+              <span class="status-text">Estrenada</span>
+            </div>
+            <h3>The Fantastic Four: First Steps</h3>
+            <p>
+              La Primera Familia enfrenta a Galactus en un mundo retrofuturista inspirado en los años 60.
+            </p>
+          </div>
+          <div class="card-footer">
+            <span>25 Jul 2025</span>
+            <span>Dir. Matt Shakman</span>
+          </div>
+        </article>
+
+        <article class="card" data-type="movie">
+          <div>
+            <div class="card-top">
+              <span class="pill pill-movie">Película</span>
+              <span class="status-text">Estrenada</span>
+            </div>
+            <h3>Spider-Man: Brand New Day</h3>
+            <p>
+              Una nueva etapa urbana y multiversal para Peter Parker tras los acontecimientos previos del UCM.
+            </p>
+          </div>
+          <div class="card-footer">
+            <span>31 Jul 2026</span>
+            <span>Dir. Destin Daniel Cretton</span>
+          </div>
+        </article>
+
+        <article class="card" data-type="series">
+          <div>
+            <div class="card-top">
+              <span class="pill pill-series">Serie</span>
+              <span class="status-text">Emitida</span>
+            </div>
+            <h3>Daredevil: Born Again (Temp. 2)</h3>
+            <p>
+              Matt Murdock continúa su cruzada en Hell's Kitchen mientras las tensiones políticas y callejeras escalan.
+            </p>
+          </div>
+          <div class="card-footer">
+            <span>Mar – May 2026</span>
+            <span>Disney+</span>
+          </div>
+        </article>
+
+        <article class="card" data-type="series">
+          <div>
+            <div class="card-top">
+              <span class="pill pill-series">Serie</span>
+              <span class="status-text">Emitida</span>
+            </div>
+            <h3>VisionQuest</h3>
+            <p>
+              White Vision busca su identidad y propósito tras los sucesos de <em>WandaVision</em> y <em>Agatha All Along</em>.
+            </p>
+          </div>
+          <div class="card-footer">
+            <span>Oct – Nov 2026</span>
+            <span>Disney+</span>
+          </div>
+        </article>
+
+        <article class="card" data-type="movie">
+          <div>
+            <div class="card-top">
+              <span class="pill pill-movie">Película</span>
+              <span class="status-text">Muy pronto</span>
+            </div>
+            <h3>Avengers: Doomsday</h3>
+            <p>
+              Colisión entre múltiples universos con un elenco masivo y el Doctor Doom en el centro del conflicto.
+            </p>
+          </div>
+          <div class="card-footer">
+            <span>18 Dic 2026</span>
+            <span>Hermanos Russo</span>
+          </div>
+        </article>
+
+        <article class="card" data-type="movie">
+          <div>
+            <div class="card-top">
+              <span class="pill pill-movie">Película</span>
+              <span class="status-text">En desarrollo</span>
+            </div>
+            <h3>Avengers: Secret Wars</h3>
+            <p>
+              El gran cierre de la Fase Seis y de la Saga del Multiverso en la pantalla grande.
+            </p>
+          </div>
+          <div class="card-footer">
+            <span>17 Dic 2027</span>
+            <span>Clímax Multiversal</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="facciones">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title display-font">FUERZAS EN COLISIÓN</h2>
+          <p class="section-subtitle">
+            Los ejes principales que definen el tablero actual del multiverso.
+          </p>
+        </div>
+      </div>
+
+      <div class="factions-grid">
+        <div class="faction-card">
+          <div class="faction-bar" style="background: var(--accent-red);"></div>
+          <h3 class="display-font">AVENGERS &amp; ALIADOS</h3>
+          <p>
+            Héroes de distintas realidades, defensores urbanos y nuevos rostros intentando contener fracturas dimensionales.
+          </p>
+        </div>
+
+        <div class="faction-card">
+          <div class="faction-bar" style="background: var(--accent-gold);"></div>
+          <h3 class="display-font">DOCTOR DOOM</h3>
+          <p>
+            Una amenaza estratégica y mística/científica capaz de alterar el equilibrio de líneas temporales completas.
+          </p>
+        </div>
+
+        <div class="faction-card">
+          <div class="faction-bar" style="background: var(--accent-cyan);"></div>
+          <h3 class="display-font">FANTASTIC FOUR</h3>
+          <p>
+            Exploradores cósmicos y científicos acostumbrados a lo imposible frente a amenazas a escala planetaria y universal.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Marvel Multiverse Hub — Página estática conceptual creada con HTML, CSS y JavaScript.</p>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
